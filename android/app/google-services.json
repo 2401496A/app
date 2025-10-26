@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "546246297842",
+    "project_id": "sustrack-f6c88",
+    "storage_bucket": "sustrack-f6c88.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:546246297842:android:9d291bf8ade98572fd286b",
+        "android_client_info": {
+          "package_name": "com.example.project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7cbxKYH-hUk22VHgJyVpfLahKmoxpoE4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
